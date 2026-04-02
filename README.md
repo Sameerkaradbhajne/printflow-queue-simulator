@@ -19,7 +19,7 @@
   ## 🌐 Live Access
 
   To view the PrintFlow Simulator directly in your browser:
-  ### 🔗 **[Click Here for the Live Website Demonstration](https://printflow-queue-simulator.vercel.app)**
+  ### 🔗 **[Click Here for the Live Website Demonstration](https://printflow-queue-simulator.vercel.app/)**
 </div>
 
 ---
